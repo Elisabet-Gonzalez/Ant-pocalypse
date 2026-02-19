@@ -5,7 +5,7 @@ using UnityEngine.UI;
 public class AntStoreAndCount : MonoBehaviour
 {
     [SerializeField]  private int antPrice;
-    private static int basePrice = 13;
+    [SerializeField] private int basePrice;
     [SerializeField] private int antCount;
     [SerializeField] private float growth;
     [SerializeField] private LarvaeCount larvae;
@@ -44,6 +44,11 @@ public class AntStoreAndCount : MonoBehaviour
     {
         return antCount;
     }
+
+    public int AntAmount()
+    {
+
+    return antCount; }
 
     public void UpdateButton()
     {
